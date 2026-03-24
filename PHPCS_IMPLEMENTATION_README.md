@@ -217,6 +217,6 @@ By using PHPCS comments strategically, we balance WordPress best practices with 
 ## Resources
 
 - [WordPress Coding Standards](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/)
-- [PHP CodeSniffer Documentation](https://github.com/squizlabs/PHP_CodeSniffer)
+- [PHP CodeSniffer Documentation](https://github.com/PHPCSStandards/PHP_CodeSniffer)
 - [WordPress Database Operations](https://developer.wordpress.org/reference/classes/wpdb/)
 - [Plugin Development Handbook](https://developer.wordpress.org/plugins/)
